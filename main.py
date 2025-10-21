@@ -57,6 +57,12 @@ while play_again:
                     print(f"👏 {player_name}, ти вгадав число {secret_number} за {count} спроб!")
                     game = False
 
+                    # Пропозиція зіграти ще раз
+                    again = input("🔁 Хочеш зіграти ще раз? (Y/N): ").lower()
+                    if again != "y":
+                        print("💌 Дякуємо за гру! До нових зустрічей! 🌈")
+                        print("═" * 100)
+                        play_again = False
             else:
                 print("⚠️ Число має бути в межах від 1 до 50. Спробуй ще раз.")
                 print("⋆⋆⋆" * 30)
